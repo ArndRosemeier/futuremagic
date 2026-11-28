@@ -167,6 +167,11 @@
       "slug": "imp",
       "title": "Imp",
       "tier": "further"
+    },
+    {
+      "slug": "core",
+      "title": "Core",
+      "tier": "further"
     }
   ]
 }
