@@ -172,6 +172,11 @@
       "slug": "core",
       "title": "Core",
       "tier": "further"
+    },
+    {
+      "slug": "glow",
+      "title": "Glow",
+      "tier": "hero"
     }
   ]
 }
