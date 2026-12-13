@@ -177,6 +177,11 @@
       "slug": "glow",
       "title": "Glow",
       "tier": "hero"
+    },
+    {
+      "slug": "memorypalace",
+      "title": "Memory Palace",
+      "tier": "hero"
     }
   ]
 }
