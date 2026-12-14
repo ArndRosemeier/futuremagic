@@ -62,8 +62,7 @@
     },
     {
       "slug": "scale",
-      "title": "Scale",
-      "tier": "hero"
+      "title": "Scale"
     },
     {
       "slug": "Playtron",
@@ -120,8 +119,7 @@
     },
     {
       "slug": "masterworld",
-      "title": "MasterWorld",
-      "tier": "hero"
+      "title": "MasterWorld"
     },
     {
       "slug": "exception",
@@ -175,8 +173,7 @@
     },
     {
       "slug": "glow",
-      "title": "Glow",
-      "tier": "hero"
+      "title": "Glow"
     },
     {
       "slug": "memorypalace",
