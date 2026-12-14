@@ -182,6 +182,11 @@
       "slug": "memorypalace",
       "title": "Memory Palace",
       "tier": "hero"
+    },
+    {
+      "slug": "solvane",
+      "title": "Solvane",
+      "tier": "hero"
     }
   ]
 }
